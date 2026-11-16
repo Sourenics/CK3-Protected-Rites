@@ -18,7 +18,8 @@ prr_rite_is_protected_trigger = {
 	}
 }
 
-# Character scope. A player, or the theological puppet of a player.
+# Character scope. A player, or the theological puppet of a player. Only used when a rite is founded:
+# the player can make a puppet found a rite.
 prr_is_player_or_player_puppet_trigger = {
 	OR = {
 		is_ai = no
@@ -38,11 +39,12 @@ prr_tenet_is_core_in_protected_rite_trigger = {
 }
 
 # Any scope, inside an Ecumenical Council (needs scope:host and scope:activity). The council's host is
-# an AI (not a player's theological puppet) and the debated proposal would change a protected rite:
-# making a tenet core or changing a doctrine changes the mainline rite, and, with the game rule set to
-# block it, prohibiting a tenet that is a core tenet of a protected rite.
+# an AI and the debated proposal would change a protected rite: making a tenet core or changing a
+# doctrine changes the mainline rite, and, with the game rule set to block it, prohibiting a tenet that
+# is a core tenet of a protected rite. A player's theological puppet counts as an AI here: the player
+# cannot call a council through a puppet or choose its proposals, so they are the puppet's own.
 prr_council_proposal_blocked_trigger = {
-	scope:host = { prr_is_player_or_player_puppet_trigger = no }
+	scope:host = { is_ai = yes }
 	OR = {
 		AND = {
 			OR = {

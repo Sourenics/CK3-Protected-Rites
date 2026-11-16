@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.2
+
+- **Fixed:** an Ecumenical Council called by a player's theological puppet (for example, a Pope who is your puppet) could still change a protected mainline rite, such as making another tenet core in place of one you chose. The mod treated those councils as the player's own, but the puppet chooses its proposals by itself. They now count as AI councils: a proposal to make a tenet core or to change a doctrine fails at the vote, even with a majority. Councils you call work as in vanilla.
+- Changes already made to a rite are not undone; you can edit your rite again to restore them.
+
 ## 1.1.1
 
 - **Fixed:** without Head of Faith Council Veto loaded, `error.log` reported "Variable 'hfcv_mod_loaded' is used but is never set" every time the game loaded. The warning was harmless and nothing else changes.

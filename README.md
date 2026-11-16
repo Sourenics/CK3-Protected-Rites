@@ -5,7 +5,7 @@
 A Crusader Kings III mod that stops the AI from rewriting a rite you founded. Since update 1.20, the Head of Rite can edit the rite's tenets and doctrines once per lifetime. If you found a rite and its Head of Rite is an AI (for example, the clerical vassal of a secular ruler), the AI can reshape it until it has nothing in common with what you created, and push it towards heresy without you ever choosing it. The Pope and other AI Heads of Faith can change it too: through Ecumenical Councils, by reaffirming a doctrine, or when a newly elected Pope swaps a tenet of his own rite. With this mod, nobody but a player can change the tenets and doctrines of the rites you follow, while the game's own rites work as in vanilla.
 
 - **Game version:** 1.20.x
-- **Mod version:** 1.1.1
+- **Mod version:** 1.1.2
 - **Author:** [Sourenics](https://github.com/Sourenics)
 - **Steam Workshop:** [Protected Rites](https://steamcommunity.com/sharedfiles/filedetails/?id=3826064639)
 
@@ -19,7 +19,7 @@ A Crusader Kings III mod that stops the AI from rewriting a rite you founded. Si
   - A newly elected AI Pope does not swap a core tenet of a protected rite.
   - An AI Head of Faith cannot use **Reaffirm Doctrine** on a protected rite.
   - An AI Head of Faith does not proclaim **Armed Pilgrimages** (or **Struggle and Submission**) a core tenet of a protected mainline rite.
-- **Ecumenical Councils called by the AI cannot change a protected mainline rite.** A proposal to make a tenet core or to change a doctrine fails at the vote, even with a majority, and the result explains why. Proposals that only permit a tenet or make it known do not change the rite and work as in vanilla. Councils you call, or that your theological puppet calls, work as in vanilla.
+- **Ecumenical Councils called by the AI cannot change a protected mainline rite.** A proposal to make a tenet core or to change a doctrine fails at the vote, even with a majority, and the result explains why. Proposals that only permit a tenet or make it known do not change the rite and work as in vanilla. Councils you call work as in vanilla. Councils called by your theological puppet count as AI councils: you cannot choose what your puppet proposes, so they cannot change a protected rite either.
 - **Which rites are protected:** a rite is protected while a player follows it, as long as it is not one of the game's own rites (Roman, Byzantine, Ambrosian, Carolingian, the heresies and so on). Rites founded during the game have no rite type, so any of them counts, including rites in an existing save. Rites founded by a player, or by a player's theological puppet, are also marked when they are founded.
 - **Players edit as usual.** If you are the Head of Rite, the vanilla rules apply: once per lifetime, piety cost and so on. Compatible with [Free Rite Editing](https://github.com/Sourenics/CK3-Free-Rite-Editing).
 - **Game rule PRR: Protect Mainline Rites**, in the game rules screen when starting a new game:
