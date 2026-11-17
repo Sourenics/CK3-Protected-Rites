@@ -4,8 +4,8 @@
 
 A Crusader Kings III mod that stops the AI from rewriting a rite you founded. Since update 1.20, the Head of Rite can edit the rite's tenets and doctrines once per lifetime. If you found a rite and its Head of Rite is an AI (for example, the clerical vassal of a secular ruler), the AI can reshape it until it has nothing in common with what you created, and push it towards heresy without you ever choosing it. The Pope and other AI Heads of Faith can change it too: through Ecumenical Councils, by reaffirming a doctrine, or when a newly elected Pope swaps a tenet of his own rite. With this mod, nobody but a player can change the tenets and doctrines of the rites you follow, while the game's own rites work as in vanilla.
 
-- **Game version:** 1.20.x
-- **Mod version:** 1.1.2
+- **Game version:** 1.21.x
+- **Mod version:** 1.1.3
 - **Author:** [Sourenics](https://github.com/Sourenics)
 - **Steam Workshop:** [Protected Rites](https://steamcommunity.com/sharedfiles/filedetails/?id=3826064639)
 
@@ -81,7 +81,7 @@ Please open an [issue](../../issues/new/choose) using the **Bug report** templat
    - **macOS:** `~/Documents/Paradox Interactive/Crusader Kings III/logs/error.log`
 
    The log is overwritten every time the game starts, so copy it right after the problem happens, before launching the game again. Ideally, reproduce the problem in a session with **only Protected Rites enabled**.
-2. **The game version** (shown in the main menu, for example 1.20.1) and **the mod version**.
+2. **The game version** (shown in the main menu, for example 1.21.0) and **the mod version**.
 3. **Your active DLCs** and **your full mod list in load order**.
 4. **The rite** that changed or could not be edited, who founded it, who its Head of Rite is, whether it is the mainline rite, what changed it (Head of Rite, Pope, Ecumenical Council…), and **the game rule settings**.
 5. **Screenshots** of the rite and of any message you got, if possible.

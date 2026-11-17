@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.3
+
+- Updated for CK3 1.21 (*Silk & Silver*). No gameplay changes: the vanilla triggers, effects, rule and Ecumenical Council event this mod copies were checked against 1.21 and are unchanged apart from the mod's own changes.
+
 ## 1.1.2
 
 - **Fixed:** an Ecumenical Council called by a player's theological puppet (for example, a Pope who is your puppet) could still change a protected mainline rite, such as making another tenet core in place of one you chose. The mod treated those councils as the player's own, but the puppet chooses its proposals by itself. They now count as AI councils: a proposal to make a tenet core or to change a doctrine fails at the vote, even with a majority. Councils you call work as in vanilla.
