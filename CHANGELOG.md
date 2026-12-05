@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.0
+
+- **Compatibility with Rite Consolidation:** a Synod called by the AI no longer changes a protected rite. Before, the AI Head of Rite of a protected rite could attend, and the Synod swapped one of the rite's tenets or doctrines back toward the main rite (for example, Criminal male adultery became Shunned). Now that Head of Rite stays away from Synods the AI calls, and Rite Consolidation counts it as a refusal: the Head of Faith who called it loses 25 opinion of your Head of Rite, which fades over about 5 years. Synods called by a player's theological puppet count as AI Synods. Synods called by a player, and a player Head of Rite's own answer, work as in Rite Consolidation.
+- Works in any load order: the override (`rcon_synod_attends_trigger`, a copy of the trigger from Rite Consolidation 1.1.3) is in its own file, which sorts after Rite Consolidation's. Without Rite Consolidation nothing changes.
+- Changes already made to a rite are not undone. If you are its Head of Rite, you can edit it again to restore them.
+
 ## 1.1.3
 
 - Updated for CK3 1.21 (*Silk & Silver*). No gameplay changes: the vanilla triggers, effects, rule and Ecumenical Council event this mod copies were checked against 1.21 and are unchanged apart from the mod's own changes.

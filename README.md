@@ -2,10 +2,10 @@
 
 # Protected Rites
 
-A Crusader Kings III mod that stops the AI from rewriting a rite you founded. Since update 1.20, the Head of Rite can edit the rite's tenets and doctrines once per lifetime. If you found a rite and its Head of Rite is an AI (for example, the clerical vassal of a secular ruler), the AI can reshape it until it has nothing in common with what you created, and push it towards heresy without you ever choosing it. The Pope and other AI Heads of Faith can change it too: through Ecumenical Councils, by reaffirming a doctrine, or when a newly elected Pope swaps a tenet of his own rite. With this mod, nobody but a player can change the tenets and doctrines of the rites you follow, while the game's own rites work as in vanilla.
+A Crusader Kings III mod that stops the AI from rewriting a rite you founded. Since update 1.20, the Head of Rite can edit the rite's tenets and doctrines once per lifetime. If you found a rite and its Head of Rite is an AI (for example, the clerical vassal of a secular ruler), the AI can reshape it until it has nothing in common with what you created, and push it towards heresy without you ever choosing it. The Pope and other AI Heads of Faith can change it too: through Ecumenical Councils, by reaffirming a doctrine, or when a newly elected Pope swaps a tenet of his own rite. Mods can add more ways, such as the Synods of Rite Consolidation. With this mod, nobody but a player can change the tenets and doctrines of the rites you follow, while the game's own rites work as in vanilla.
 
 - **Game version:** 1.21.x
-- **Mod version:** 1.1.3
+- **Mod version:** 1.2.0
 - **Author:** [Sourenics](https://github.com/Sourenics)
 - **Steam Workshop:** [Protected Rites](https://steamcommunity.com/sharedfiles/filedetails/?id=3826064639)
 
@@ -20,6 +20,7 @@ A Crusader Kings III mod that stops the AI from rewriting a rite you founded. Si
   - An AI Head of Faith cannot use **Reaffirm Doctrine** on a protected rite.
   - An AI Head of Faith does not proclaim **Armed Pilgrimages** (or **Struggle and Submission**) a core tenet of a protected mainline rite.
 - **Ecumenical Councils called by the AI cannot change a protected mainline rite.** A proposal to make a tenet core or to change a doctrine fails at the vote, even with a majority, and the result explains why. Proposals that only permit a tenet or make it known do not change the rite and work as in vanilla. Councils you call work as in vanilla. Councils called by your theological puppet count as AI councils: you cannot choose what your puppet proposes, so they cannot change a protected rite either.
+- **Synods of [Rite Consolidation](https://steamcommunity.com/sharedfiles/filedetails/?id=3814153993) cannot change a protected rite.** When the AI calls a Synod, the AI Head of Rite of a protected rite stays away, so the Synod does not move your rite back toward the main rite. Rite Consolidation counts it as a refusal: the Head of Faith who called it loses 25 opinion of your Head of Rite, which fades over about 5 years. Synods called by your theological puppet count as AI Synods. Synods you call, and your own answer when you are the Head of Rite, work as in Rite Consolidation. Without Rite Consolidation nothing changes.
 - **Which rites are protected:** a rite is protected while a player follows it, as long as it is not one of the game's own rites (Roman, Byzantine, Ambrosian, Carolingian, the heresies and so on). Rites founded during the game have no rite type, so any of them counts, including rites in an existing save. Rites founded by a player, or by a player's theological puppet, are also marked when they are founded.
 - **Players edit as usual.** If you are the Head of Rite, the vanilla rules apply: once per lifetime, piety cost and so on. Compatible with [Free Rite Editing](https://github.com/Sourenics/CK3-Free-Rite-Editing).
 - **Game rule PRR: Protect Mainline Rites**, in the game rules screen when starting a new game:
@@ -67,7 +68,8 @@ Subscribe on the Steam Workshop page and enable the mod in the Paradox launcher.
 - Overrides three vanilla scripted effects in its own file (`common/scripted_effects/zzz_prr_rite_effects.txt`): `rite_yearly_hor_divergence_drift_effect` (the Head of Rite's yearly drift), `pam_heresy_c1_pick_diverging_rite_effect` (the rite a heresy outbreak diverges) and `head_of_faith_change_core_tenet_effect` (the tenet a newly elected AI Pope swaps).
 - Overrides five vanilla scripted triggers in its own file (`common/scripted_triggers/zzz_prr_triggers.txt`): `pam_doctrine_can_be_reaffirm` (Reaffirm Doctrine), `pam_ai_can_proclaim_armed_pilgrimages_core_trigger` and `pam_ai_can_proclaim_struggle_submission_core_trigger` (the AI making those tenets core), and `pam_tenet_can_be_prohibited_trigger` and `pam_tenet_can_be_prohibited_no_actor_trigger` (prohibiting a tenet with a bull or decision).
 - Overrides the Ecumenical Council vote tally event, `ecumenical_council_events.0080`, through `id_override_priority`.
-- Each override is a copy of the vanilla script with small, marked changes. Other mods that change the same rule, effects, triggers or event are not compatible without a patch.
+- **Compatible with [Rite Consolidation](https://steamcommunity.com/sharedfiles/filedetails/?id=3814153993)**, in any load order. Overrides one of its scripted triggers in its own file (`common/scripted_triggers/zzz_prr_rcon_triggers.txt`): `rcon_synod_attends_trigger` (whether an AI Head of Rite attends a Synod). It is a copy of the trigger from Rite Consolidation 1.1.3 with a small, marked change; the file sorts after Rite Consolidation's, so the game uses this copy whatever the load order. Without Rite Consolidation nothing uses it. If a later version of Rite Consolidation changes that trigger, Protected Rites will need an update.
+- Each override of vanilla script is a copy with small, marked changes. Other mods that change the same rule, effects, triggers or event are not compatible without a patch.
 - Adds to the `on_rite_created`, `on_rite_updated`, `on_game_start_after_lobby` and `yearly_global_pulse` on_actions without overriding them.
 - Can be added to an existing save: rites founded during the game are recognised from the moment you enable it. Game rules cannot be changed after a game has started, so an existing save uses the default settings (Protected, and Allowed). Can be removed at any time.
 
@@ -88,7 +90,7 @@ Please open an [issue](../../issues/new/choose) using the **Bug report** templat
 
 ## Credits
 
-Idea and testing by Sourenics.
+Idea and testing by Sourenics. The Synod trigger in `zzz_prr_rcon_triggers.txt` is a copy from [Rite Consolidation](https://steamcommunity.com/sharedfiles/filedetails/?id=3814153993) by Sarvoth, with the protection added.
 
 ## License
 
@@ -102,4 +104,4 @@ Forks, translations and alternative versions are welcome, provided that you:
 
 ### Paradox Interactive content
 
-Crusader Kings III and its content are © Paradox Interactive AB and are **not** covered by this license. This includes the `can_edit_rite` scripted rule and the overridden scripted effects, scripted triggers and event, which are copies of Paradox script with small changes by this mod. This project is an unofficial fan-made mod, not affiliated with or endorsed by Paradox Interactive. Like every CK3 mod, it must be distributed free of charge.
+Crusader Kings III and its content are © Paradox Interactive AB and are **not** covered by this license. This includes the `can_edit_rite` scripted rule and the overridden scripted effects, scripted triggers and event, which are copies of Paradox script with small changes by this mod. The Synod trigger copied from Rite Consolidation belongs to its author and is not covered by this license either. This project is an unofficial fan-made mod, not affiliated with or endorsed by Paradox Interactive. Like every CK3 mod, it must be distributed free of charge.
